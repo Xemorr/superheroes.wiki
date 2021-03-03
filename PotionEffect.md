@@ -6,7 +6,9 @@ The skill takes in three parameters from the config:
 - duration (the duration for the potion effect to last)
 
 If the type is not specified, it defaults to regeneration.
+
 If the potency is not specified, it defaults to 1.
+
 If the duration is not specified, it defaults to lasting "forever" (actually 1200 days~, but good enough)
 
 
