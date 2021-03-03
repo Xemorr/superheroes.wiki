@@ -2,6 +2,10 @@
 
 Aerosurfer is one of the 32 stock heroes within Superheroes2. 
 
+Aerosurfer has two skills: [WALKER]() and [SNEAKINGPOTION]()
+Walker allows aerosurfer to place glass blocks underneath its feet in order to be able to pseudo-fly whenever it is sneaking. 
+Sneaking Potion means that while aerosurfer is sneaking, it gains speed 2.
+
 Default Config
 ```yml
 Aerosurfer:
