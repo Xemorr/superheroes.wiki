@@ -1,0 +1,1 @@
+This is the main page to document all of the stock heroes
