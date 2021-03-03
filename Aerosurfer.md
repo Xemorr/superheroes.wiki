@@ -2,7 +2,7 @@
 
 Aerosurfer is one of the 32 stock heroes within Superheroes2. 
 
-`
+```
 Aerosurfer:
   colouredName: "&7&lAerosurfer"
   description: "You can create platforms under you by sneak + jumping"
@@ -24,4 +24,4 @@ Aerosurfer:
       skill: SNEAKINGPOTION
       type: SPEED
       potency: 2
-`
+```
