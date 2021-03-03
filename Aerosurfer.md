@@ -2,7 +2,8 @@
 
 Aerosurfer is one of the 32 stock heroes within Superheroes2. 
 
-```
+Default Config
+```yml
 Aerosurfer:
   colouredName: "&7&lAerosurfer"
   description: "You can create platforms under you by sneak + jumping"
