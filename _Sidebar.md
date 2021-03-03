@@ -2,4 +2,4 @@
 - [Aerosurfer](https://github.com/Xemorr/superheroes/wiki/Aerosurfer)
 
 # Skills
-- PotionEffect
+- [PotionEffect](https://github.com/Xemorr/superheroes/wiki/PotionEffect)
