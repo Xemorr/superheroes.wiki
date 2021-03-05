@@ -4,11 +4,11 @@ Heroes will generally look like this.
 
 ```yml
 Name:
-  colouredName: "use minecraft colour codes to clour it"
-  description: "Title text that will appear when the power is equipped"
+  colouredName: "use minecraft colour codes to colour it"
+  description: "the bottom of the title that appears when you gain the hero"
   skills:
     nameyourskill:
-      skill: "Skill that is recognised by SuperHeroes2, check the rest of the wiki or scour through the stock heroes"
+      skill: "Skill that is recognised by Superheroes2, check the rest of the wiki or scour through the stock heroes"
       # details of the skill which you will find in the wiki
 ```
 
