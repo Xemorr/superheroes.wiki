@@ -4,10 +4,13 @@ Creeper Hero is one of the 32 stock heroes within Superheroes2.
 
 Imitating the abilities of a creeper, the Creeper Hero will explode and be launched upwards after holding shift for 2 consecutive seconds.
 
-The creeper has one ability consisting of three parts: (CREEPER)[], (REMOTEDETONATION)[], and(DAMAGERESISTANCE)[].
+The creeper has one ability consisting of three parts: CREEPER, REMOTEDETONATION and DAMAGERESISTANCE.
 
-Creeper & Remote detonation cause an explosion while damage resistance grants the creeper immunity from the self-explosion.
+Creeper causes an explosion at the hero's feet after a sneaking for 2 seconds (default) damaging anyone nearby and sending the hero flying into the air.
 
+Remote Detonation allows the hero to detonate any creeper it looks at by sneaking 
+
+Damage Resistance prevents the hero from being damaged by explosions.
 
 Default Config
 ```yml
