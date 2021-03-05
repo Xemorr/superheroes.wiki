@@ -1,3 +1,6 @@
+# Other
+- [Config](https://github.com/Xemorr/superheroes/wiki/Configuration)
+
 # Heroes
 - [Aerosurfer](https://github.com/Xemorr/superheroes/wiki/Aerosurfer)
 - [Chicken](https://github.com/Xemorr/superheroes/wiki/Chicken)
