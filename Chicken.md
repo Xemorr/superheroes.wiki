@@ -2,7 +2,7 @@
 
 Chicken is one of the 32 stock heroes within SuperHeroes2.
 
-Chicken has two skills: [EGGLAYER]() and [POTIONEFFECT]().
+Chicken has two skills: [EGGLAYER]() and [POTIONEFFECT](https://github.com/Xemorr/superheroes/wiki/PotionEffect).
 
 Chicken has the slowfalling potion effect and speed 2. It also lays eggs every 15 seconds. This hero is mostly a joke, but its Speed II shouldn't be underestimated.
 
