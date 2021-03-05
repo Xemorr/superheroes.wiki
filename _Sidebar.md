@@ -1,4 +1,4 @@
-# Other
+# General
 - [Config](https://github.com/Xemorr/superheroes/wiki/Configuration)
 
 # Heroes
