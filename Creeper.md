@@ -1,4 +1,4 @@
-# Creeper hero
+# Creeper Hero
 
 Creeper Hero is one of the 32 stock heroes within Superheroes2.
 
