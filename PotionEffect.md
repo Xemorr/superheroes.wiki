@@ -11,5 +11,5 @@ If the potency is not specified, it defaults to 1.
 
 If the duration is not specified, it defaults to lasting "forever" (actually 1200 days~, but good enough)
 
-
+The type of the potion effect is loaded in using the Spigot API's PotionEffectType Enum, this means you need to refer to potion effects by their name in that enum. https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html
 
