@@ -1,6 +1,7 @@
 # General
 - [Home](https://github.com/Xemorr/superheroes/wiki)
 - [Config](https://github.com/Xemorr/superheroes/wiki/Configuration)
+- [Writing your own Heroes](https://github.com/Xemorr/superheroes/wiki/Writing-Heroes)
 
 # Heroes
 - [Aerosurfer](https://github.com/Xemorr/superheroes/wiki/Aerosurfer)
