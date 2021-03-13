@@ -1,4 +1,4 @@
-#Sorcerer Hero
+# Sorcerer Hero
 
 Sorcerer is one of the 32 stock heroes within Superheroes2, and as of writing this, is by far the most complex.
 
