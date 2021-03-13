@@ -6,7 +6,8 @@ Sorcerer is a hero composed of many different spells and is a hero going for the
 
 How is this balanced? The sorcerer must spend redstone to execute many of these spells and many of the spells have a cooldown. You also need to craft the spell books yourself, although the recipe for a book and quill is cheaper as a Sorcerer, only requiring three paper and they can be recycled by just putting them into a crafting table.
 
-`Sorcerer:
+```yml
+Sorcerer:
   colouredName: "&5&lSorcerer"
   description: "You can create magical spell books and wield them using redstone"
   skills:
@@ -189,4 +190,5 @@ How is this balanced? The sorcerer must spend redstone to execute many of these 
           - "GOLD_BLOCK"
           - "COAL_BLOCK"
           - "LAPIS_BLOCK"
-          - "EMERALD_BLOCK"`
+          - "EMERALD_BLOCK"
+```
