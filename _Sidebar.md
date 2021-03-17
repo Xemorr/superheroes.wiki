@@ -8,6 +8,7 @@
 - [Chicken](https://github.com/Xemorr/superheroes/wiki/Chicken)
 - [Creeper](https://github.com/Xemorr/superheroes/wiki/Creeper)
 - [Disguise](https://github.com/Xemorr/superheroes/wiki/Disguise)
+- [Dolphin](https://github.com/Xemorr/superheroes/wiki/Dolphin)
 - [Sorcerer](https://github.com/Xemorr/superheroes/wiki/Sorcerer)
 # Skills
 - [PotionEffect](https://github.com/Xemorr/superheroes/wiki/PotionEffect)
