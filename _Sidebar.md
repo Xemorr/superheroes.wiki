@@ -11,4 +11,6 @@
 - [Dolphin](https://github.com/Xemorr/superheroes/wiki/Dolphin)
 - [Sorcerer](https://github.com/Xemorr/superheroes/wiki/Sorcerer)
 # Skills
+- [AuraSkill](https://github.com/Xemorr/superheroes/wiki/AuraSkill)
+- [BlockRaySkill](https://github.com/Xemorr/superheroes/wiki/BlockRaySkill)
 - [PotionEffect](https://github.com/Xemorr/superheroes/wiki/PotionEffect)
