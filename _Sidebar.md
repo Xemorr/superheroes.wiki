@@ -2,6 +2,7 @@
 - [Home](https://github.com/Xemorr/superheroes/wiki)
 - [Config](https://github.com/Xemorr/superheroes/wiki/Configuration)
 - [Writing your own Heroes](https://github.com/Xemorr/superheroes/wiki/Writing-Heroes)
+- [Potion Types](https://github.com/Xemorr/superheroes/wiki/PotionTypes)
 
 # Heroes
 - [Aerosurfer](https://github.com/Xemorr/superheroes/wiki/Aerosurfer)
@@ -14,3 +15,4 @@
 - [AuraSkill](https://github.com/Xemorr/superheroes/wiki/AuraSkill)
 - [BlockRaySkill](https://github.com/Xemorr/superheroes/wiki/BlockRaySkill)
 - [PotionEffect](https://github.com/Xemorr/superheroes/wiki/PotionEffect)
+- [ConsumeSkill](https://github.com/Xemorr/superheroes/wiki/ConsumeSkill)
