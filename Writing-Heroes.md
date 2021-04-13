@@ -12,4 +12,4 @@ Name:
       # details of the skill which you will find in the wiki
 ```
 
-Save this inside a `.yml` file inside of the powers folder
+Save this inside a `.yml` file inside of the powers folder.
