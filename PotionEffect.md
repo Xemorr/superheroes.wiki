@@ -12,7 +12,7 @@ If the potency is not specified, it defaults to 1.
 If the duration is not specified, it defaults to lasting "forever" (actually 1200 days~, but good enough)
 
 Example
-```
+```yml
 speed:
       skill: POTIONEFFECT
       type: INCREASE_DAMAGE //Notice how it says "INCREASE_DAMAGE" rather than Strength, the vanilla minecraft names don't always work! Read below.
