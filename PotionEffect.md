@@ -15,7 +15,8 @@ Example
 ```yml
 speed:
       skill: POTIONEFFECT
-      type: INCREASE_DAMAGE //Notice how it says "INCREASE_DAMAGE" rather than Strength, the vanilla minecraft names don't always work! Read below.
+//Notice how it says "INCREASE_DAMAGE" rather than Strength, the vanilla minecraft names don't always work! Read below.
+      type: INCREASE_DAMAGE 
       potency: 2
 ```
 
