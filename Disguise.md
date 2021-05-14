@@ -1,6 +1,6 @@
 # Disguise Hero
 
-Disguise is one of the 32 stock heroes within SuperHeroes2.
+Disguise is one of the 33 stock heroes within SuperHeroes2.
 
 Disguise has one ability consisting of three parts: [SNEAK](), [SNEAKINGPOTION](), and [DECOY]().
 
