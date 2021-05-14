@@ -1,6 +1,6 @@
 # Sorcerer Hero
 
-Sorcerer is one of the 32 stock heroes within Superheroes2, and as of writing this, is by far the most complex.
+Sorcerer is one of the 33 stock heroes within Superheroes2, and as of writing this, is by far the most complex.
 
 Sorcerer is a hero composed of many different spells and is a hero going for the "jack of all trades, master of none" paradigm, the sorcerer can shoot arrows, snowballs, tridents, eggs, fireballs, lightning and TNT. While, Zeus can shoot lightning more often and without cost, this is made up for in the variety of abilities the Sorcerer has. The sorcerer can also place water, lava and fire and transmute ingot blocks into redstone blocks.
 
