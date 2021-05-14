@@ -1,6 +1,6 @@
 # Creeper Hero
 
-Creeper Hero is one of the 32 stock heroes within Superheroes2.
+Creeper Hero is one of the 33 stock heroes within Superheroes2.
 
 Imitating the abilities of a creeper, the Creeper Hero will explode and be launched upwards after holding shift for 2 consecutive seconds.
 
