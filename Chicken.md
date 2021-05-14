@@ -1,6 +1,6 @@
 # Chicken Hero
 
-Chicken is one of the 32 stock heroes within SuperHeroes2.
+Chicken is one of the 33 stock heroes within SuperHeroes2.
 
 Chicken has two skills: [EGGLAYER]() and [POTIONEFFECT](https://github.com/Xemorr/superheroes/wiki/PotionEffect).
 
