@@ -1,6 +1,6 @@
 # Aerosurfer Hero
 
-Aerosurfer is one of the 32 stock heroes within Superheroes2. 
+Aerosurfer is one of the 33 stock heroes within Superheroes2. 
 
 Aerosurfer has two skills: [WALKER]() and [SNEAKINGPOTION]()
 
