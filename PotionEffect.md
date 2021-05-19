@@ -15,9 +15,9 @@ Example
 ```yml
 //Notice how it says "INCREASE_DAMAGE" rather than Strength, the vanilla minecraft names don't always work! Read below.
 speed:
-      skill: POTIONEFFECT
-      type: INCREASE_DAMAGE 
-      potency: 2
+  skill: POTIONEFFECT
+  type: INCREASE_DAMAGE 
+  potency: 2
 ```
 
 The type of the potion effect is loaded in using the Spigot API's PotionEffectType Enum, this means you need to refer to potion effects by their name in that enum. https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/potion/PotionEffectType.html
