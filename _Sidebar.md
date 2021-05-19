@@ -12,7 +12,8 @@
 - [Dolphin](https://github.com/Xemorr/superheroes/wiki/Dolphin)
 - [Sorcerer](https://github.com/Xemorr/superheroes/wiki/Sorcerer)
 # Skills
-- [AuraSkill](https://github.com/Xemorr/superheroes/wiki/AuraSkill)
-- [BlockRaySkill](https://github.com/Xemorr/superheroes/wiki/BlockRaySkill)
+- [Aura](https://github.com/Xemorr/superheroes/wiki/AuraSkill)
+- [BlockRay](https://github.com/Xemorr/superheroes/wiki/BlockRaySkill)
 - [PotionEffect](https://github.com/Xemorr/superheroes/wiki/PotionEffect)
-- [ConsumeSkill](https://github.com/Xemorr/superheroes/wiki/ConsumeSkill)
+- [Consume](https://github.com/Xemorr/superheroes/wiki/ConsumeSkill)
+- [DamageResistance](https://github.com/Xemorr/superheroes/wiki/DamageResistance)
