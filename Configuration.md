@@ -4,6 +4,8 @@ The reroll item defines the item that will be used to reroll the equipped hero. 
 
 `powerOnStart` determines if players joining for the first time will obtain a power. Set it to `false` if you do not want this.
 
+Within `heroCommand`, there is a `cooldown` field, this is used to set the cooldown of the /hero command
+
 ```yml
 reroll:
   item:
