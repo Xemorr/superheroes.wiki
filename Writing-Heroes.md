@@ -4,7 +4,7 @@ Heroes will generally look like this.
 
 ```yml
 Name:
-  colouredName: "use minecraft colour codes to colour it"
+  colouredName: "use [MineDown](https://github.com/Phoenix616/MineDown) to colour it"
   description: "the bottom of the title that appears when you gain the hero"
   skills:
     nameyourskill:
