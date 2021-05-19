@@ -2,7 +2,6 @@
 - [Home](https://github.com/Xemorr/superheroes/wiki)
 - [Config](https://github.com/Xemorr/superheroes/wiki/Configuration)
 - [Writing your own Heroes](https://github.com/Xemorr/superheroes/wiki/Writing-Heroes)
-- [Potion Types](https://github.com/Xemorr/superheroes/wiki/PotionTypes)
 - [Permissions](https://github.com/Xemorr/superheroes/wiki/Permissions)
 
 # Heroes
