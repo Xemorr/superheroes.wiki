@@ -16,4 +16,4 @@
 - [BlockRay](https://github.com/Xemorr/superheroes/wiki/BlockRaySkill)
 - [PotionEffect](https://github.com/Xemorr/superheroes/wiki/PotionEffect)
 - [Consume](https://github.com/Xemorr/superheroes/wiki/ConsumeSkill)
-- [DamageResistance](https://github.com/Xemorr/superheroes/wiki/DamageResistance)
+- [DamageResistance](https://github.com/Xemorr/superheroes/wiki/Damage-Resistance)
