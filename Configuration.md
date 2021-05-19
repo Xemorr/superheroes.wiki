@@ -7,7 +7,6 @@ The reroll item defines the item that will be used to reroll the equipped hero. 
 ```yml
 reroll:
   item:
-    ==: org.bukkit.inventory.ItemStack #this must be here, don't remove it.
     type: DIAMOND_BLOCK
     amount: 1
   isEnabled: true
@@ -15,4 +14,7 @@ reroll:
   cooldown: 1
 powerOnStart:
   isEnabled: true
+  showHero: true
+heroCommand:
+  cooldown: 0 #cooldown in seconds
 ```
