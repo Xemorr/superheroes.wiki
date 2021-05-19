@@ -13,4 +13,5 @@ Name:
 ```
 
 Learn about [MineDown](https://github.com/Phoenix616/MineDown) here
+
 Save this inside a `.yml` file inside of the powers folder.
