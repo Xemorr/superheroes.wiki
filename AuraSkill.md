@@ -1,4 +1,4 @@
-#AuraSkill
+# AuraSkill
 
 Grants potion effect to nearby players with a configurable duration and potency
 
