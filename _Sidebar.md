@@ -11,6 +11,7 @@
 - [Disguise](https://github.com/Xemorr/superheroes/wiki/Disguise)
 - [Dolphin](https://github.com/Xemorr/superheroes/wiki/Dolphin)
 - [Sorcerer](https://github.com/Xemorr/superheroes/wiki/Sorcerer)
+
 # Skills
 - [Aura](https://github.com/Xemorr/superheroes/wiki/AuraSkill)
 - [BlockRay](https://github.com/Xemorr/superheroes/wiki/BlockRaySkill)
@@ -19,3 +20,6 @@
 - [DamageResistance](https://github.com/Xemorr/superheroes/wiki/Damage-Resistance)
 - [Slime](https://github.com/Xemorr/superheroes/wiki/Slime-Skill)
 - [Crafting](https://github.com/Xemorr/superheroes/wiki/Crafting-Skill)
+
+# Config Types
+- [Item](https://github.com/Xemorr/superheroes/wiki/Item-Configs)
