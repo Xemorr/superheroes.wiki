@@ -18,3 +18,4 @@
 - [Consume](https://github.com/Xemorr/superheroes/wiki/ConsumeSkill)
 - [DamageResistance](https://github.com/Xemorr/superheroes/wiki/Damage-Resistance)
 - [Slime](https://github.com/Xemorr/superheroes/wiki/Slime-Skill)
+- [Crafting](https://github.com/Xemorr/superheroes/wiki/Crafting-Skill)
