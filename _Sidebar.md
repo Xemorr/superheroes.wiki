@@ -2,7 +2,7 @@
 - [Home](https://github.com/Xemorr/superheroes/wiki)
 - [Config](https://github.com/Xemorr/superheroes/wiki/Configuration)
 - [Writing your own Heroes](https://github.com/Xemorr/superheroes/wiki/Writing-Heroes)
-- [Database](https://github.com/Xemorr/superheroes/wiki/Switching-to-MySQL)
+- [Switching to MySQL](https://github.com/Xemorr/superheroes/wiki/Switching-to-MySQL)
 - [Permissions](https://github.com/Xemorr/superheroes/wiki/Permissions)
 
 # Heroes
