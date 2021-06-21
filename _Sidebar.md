@@ -24,3 +24,4 @@
 
 # Config Types
 - [Item](https://github.com/Xemorr/superheroes/wiki/Item-Configs)
+- [Conditions](https://github.com/Xemorr/superheroes/wiki/Conditions)
