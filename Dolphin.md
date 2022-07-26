@@ -1,5 +1,5 @@
 # Dolphin Hero
-Dolphin is one of the 33 stock heroes within Superheroes2.
+Dolphin is one of the 34 stock heroes within Superheroes2.
 
 The Dolphin has two skills, the granting of Dolphin's Grace to oneself and nearby allies: [POTIONEFFECT](), AURA(). Furthermore the consumption of ink sacs will grant regeneration: [CONSUME]().
 
@@ -9,8 +9,9 @@ Aura will grant nearby allies the specified potion effect.
 Default Config
 ```yml
 Dolphin:
-  colouredName: "&9&lDolphin"
-  description: "You can swim at great speeds, nearby players are given dolphins grace! Ink Sacs are consumable."
+  colouredName: <bold><blue>Dolphin
+  description: You can swim at great speeds, nearby players are given dolphins grace!
+    Ink Sacs are consumable.
   skills:
     dolphinsGrace:
       skill: POTIONEFFECT
@@ -36,5 +37,5 @@ Dolphin:
     OHKOSquid:
       skill: OHKO
       entityTypes:
-        - "SQUID"
+      - SQUID
 ```
