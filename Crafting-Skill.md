@@ -17,18 +17,18 @@ rotten_flesh:
 
 Here is an example of a shaped recipe.
 ```yaml
-bow:
-  skill: CRAFTING
-  isShaped: true
-  result:
-    type: BOW
-    amount: 1
-    metadata:
-      displayName: "&6Scavenger's Bow"
-  recipe:
-    - " SS"
-    - "S S"
-    - " SS"
-  recipeKeys:
-    STICK: "S"
+    bow:
+      skill: CRAFTING
+      isShaped: true
+      result:
+        type: BOW
+        amount: 1
+        metadata:
+          displayName: <gold>Scavenger's Bow
+      recipe:
+      - ' SS'
+      - S S
+      - ' SS'
+      recipeKeys:
+        STICK: S
 ```
