@@ -1,6 +1,6 @@
 # Disguise Hero
 
-Disguise is one of the 33 stock heroes within SuperHeroes2.
+Disguise is one of the 34 stock heroes within SuperHeroes2.
 
 Disguise has one ability consisting of three parts: [SNEAK](), [SNEAKINGPOTION](), and [DECOY]().
 
@@ -9,11 +9,11 @@ When shifting an armourstand will spawn in the original place of the player, whi
 Default Config
 ```yml
 Disguise:
-  colouredName: "&7&lDisguise"
-  description: "You can trick players with your waifu disguise."
+  colouredName: <bold><gray>Disguise
+  description: You can trick players with your waifu disguise.
   skills:
     sneak:
-      skill: SNEAK #stops mobs from targeting the player while they are meeting the below conditions.
+      skill: SNEAK # stops mobs from targeting the player while they are meeting the below conditions.
       needsInvisibility: true
       mustSneak: true
     invisibility:
@@ -26,7 +26,7 @@ Disguise:
       potency: 2
     decoy:
       skill: DECOY
-      color: #color of the leather armor
+      color: # color of the leather armor
         red: 255
         green: 0
         blue: 255
