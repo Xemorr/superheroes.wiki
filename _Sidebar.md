@@ -4,6 +4,7 @@
 - [Writing your own Heroes](https://github.com/Xemorr/superheroes/wiki/Writing-Heroes)
 - [Switching to MySQL](https://github.com/Xemorr/superheroes/wiki/Switching-to-MySQL)
 - [Permissions](https://github.com/Xemorr/superheroes/wiki/Permissions)
+- [Switching to MiniMessage from Minedown](https://github.com/Xemorr/superheroes/wiki/Switching-from-MineDown-to-MiniMessage)
 
 # Heroes
 - [Aerosurfer](https://github.com/Xemorr/superheroes/wiki/Aerosurfer)
