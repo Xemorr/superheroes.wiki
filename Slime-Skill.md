@@ -5,8 +5,8 @@ Allows you to bounce along the ground as if every block is a slime block! There 
 Example Config
 ```yaml
 Slime:
-  colouredName: "&a&lSlime"
-  description: "You can bounce along the floor"
+  colouredName: <bold><green>Slime
+  description: You can bounce along the floor
   skills:
     slimeboots:
       skill: SLIME
