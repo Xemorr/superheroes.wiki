@@ -3,8 +3,9 @@ Extract from the stock hero, Floral. Material is the item that will be consumed,
 
 ```yml
 Floral:
-  colouredName: "&a&lFloral"
-  description: "Wherever you look, you create flowers. Right-clicking with flowers consumes them."
+  colouredName: <bold><green>Floral
+  description: Wherever you look, you create flowers. Right-clicking with flowers
+    consumes them.
   skills:
     poppy:
       skill: CONSUME
