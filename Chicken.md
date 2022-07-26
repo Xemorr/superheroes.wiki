@@ -1,6 +1,6 @@
 # Chicken Hero
 
-Chicken is one of the 33 stock heroes within SuperHeroes2.
+Chicken is one of the 34 stock heroes within SuperHeroes2.
 
 Chicken has two skills: [EGGLAYER]() and [POTIONEFFECT](https://github.com/Xemorr/superheroes/wiki/PotionEffect).
 
@@ -9,8 +9,8 @@ Chicken has the slowfalling potion effect and speed 2. It also lays eggs every 1
 Default Config
 ```yml
 Chicken:
-  colouredName: "&e&lChicken"
-  description: "You're a chicken."
+  colouredName: <bold><yellow>Chicken
+  description: You're a chicken.
   skills:
     eggLayer:
       skill: EGGLAYER
