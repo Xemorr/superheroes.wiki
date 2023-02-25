@@ -1,5 +1,5 @@
 # Item Configs (ItemStackData)
-Last updated on 12/12/2022
+Last updated on 25/02/2023
 
 
 This is the standard format all (if not, most) fields follow when describing an item within Superheroes.
