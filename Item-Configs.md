@@ -20,6 +20,7 @@ metadata:
     - "<red>The lore of the item in red using MiniMessage syntax"
   isUnbreakable: false
   durability: 0 # Allows you to set the durability of the item, 0 = full durability
+  customModelData: 0 # custom model data id
   attributes: #supports all attributes at https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html (just ignore the GENERIC_)
     MAX_HEALTH: 
       value: 1
