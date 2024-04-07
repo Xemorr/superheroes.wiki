@@ -1,5 +1,5 @@
 # Item Configs (ItemStackData)
-Last updated on 29/09/2023
+Last updated on 07/04/2024
 
 
 This is the standard format all (if not, most) fields follow when describing an item within Superheroes.
@@ -35,4 +35,8 @@ metadata:
     red: 255
     green: 255 
     blue: 255
+  potion: # only works on potion like items
+    type: # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html
+    extended: true/false # whether it should be for the longer duration or not
+    upgraded: true/false # whether it should be potency I or II
 ```
