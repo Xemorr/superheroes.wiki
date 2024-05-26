@@ -1,0 +1,32 @@
+For minecraft version 1.20.6
+
+## Trim patterns:
+* COAST
+* DUNE
+* EYE
+* HOST
+* RAISER
+* RIB
+* SENTRY
+* SHAPER
+* SILENCE
+* SNOUT
+* SPIRE
+* TIDE
+* VEX
+* WARD
+* WAYFINDER
+* WILD
+
+## Trim materials:
+* AMETHYST
+* COPPER
+* DIAMOND
+* EMERALD
+* GOLD
+* IRON
+* LAPIS
+* NETHERITE
+* QUARTZ
+* REDSTONE
+
