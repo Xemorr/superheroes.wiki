@@ -27,3 +27,4 @@
 # Config Types
 - [Item](https://github.com/Xemorr/superheroes/wiki/Item-Configs)
 - [Conditions](https://github.com/Xemorr/superheroes/wiki/Conditions)
+- [List of all potions](https://github.com/Xemorr/superheroes/wiki/List-of-all-the-potions)
