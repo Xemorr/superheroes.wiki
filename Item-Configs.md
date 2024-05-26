@@ -44,5 +44,3 @@ metadata:
 [List of all enchantment names](https://github.com/Xemorr/superheroes/wiki/List-of-all-the-enchantments)
 
 [List of all trim patterns and materials](https://github.com/Xemorr/superheroes/wiki/List-of-all-the-trim)
-
-[List of all potion names](https://github.com/Xemorr/superheroes/wiki/List-of-all-the-potions)
