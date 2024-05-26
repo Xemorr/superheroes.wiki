@@ -27,7 +27,7 @@ metadata:
       equipmentslot: HAND # Supports all equipment slots at https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/EquipmentSlot.html
       operation: ADD_NUMBER # Supports all operations at https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/AttributeModifier.Operation.html
   enchants:
-    protection: 4 # Generally, the sensible name for the enchant in english, separated by underscores
+    protection: 4 # Generally, the sensible name for the enchant in english, separated by underscores (https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html)
   trim: # Lets you add a trim to armor
     pattern: EYE
     material: COPPER
