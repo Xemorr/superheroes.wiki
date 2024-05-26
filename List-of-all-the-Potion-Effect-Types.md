@@ -38,3 +38,5 @@ For minecraft version 1.20.6
 * WEAVING
 * WIND_CHARGED
 * WITHER
+
+See: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html for an always up to date list
