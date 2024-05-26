@@ -27,8 +27,7 @@ metadata:
       equipmentslot: HAND # Supports all equipment slots at https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/EquipmentSlot.html
       operation: ADD_NUMBER # Supports all operations at https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/AttributeModifier.Operation.html
   enchants:
-    protection: 4 # Generally, the sensible name for the enchant in english, separated by underscores (https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html)
-  trim: # Lets you add a trim to armor
+    protection: 4 # Generally, the sensible name for the enchant in english, separated by underscores
     pattern: EYE
     material: COPPER
   color: # Only works on Leather Armor, this specific RGB value would make it white
@@ -36,7 +35,7 @@ metadata:
     green: 255
     blue: 255
   potion: # Only works on potion like items
-    type: # Generally, the sensible name for the potion in english, separated by underscores
+    type: # Generally, the sensible name for the potion in english, separated by underscores (https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html)
     extended: true/false # Whether it should be for the longer duration or not
     upgraded: true/false # Whether it should be potency I or II
 ```
