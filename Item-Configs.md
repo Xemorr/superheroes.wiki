@@ -20,23 +20,29 @@ metadata:
     - "<red>The lore of the item in red using MiniMessage syntax"
   isUnbreakable: false
   durability: 0 # Allows you to set the durability of the item, 0 = full durability
-  customModelData: 0 # custom model data id
-  attributes: #supports all attributes at https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html (just ignore the GENERIC_)
+  customModelData: 0 # Custom model data id
+  attributes: # Supports all attributes at https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html (just ignore the GENERIC_)
     MAX_HEALTH: 
       value: 1
       equipmentslot: HAND # Supports all equipment slots at https://hub.spigotmc.org/javadocs/spigot/org/bukkit/inventory/EquipmentSlot.html
       operation: ADD_NUMBER # Supports all operations at https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/AttributeModifier.Operation.html
   enchants:
     protection: 4 # Generally, the sensible name for the enchant in english, separated by underscores
-  trim: # lets you add a trim to armor
+  trim: # Lets you add a trim to armor
     pattern: EYE
     material: COPPER
-  color: # only works on Leather Armor, this specific RGB value would make it white
+  color: # Only works on Leather Armor, this specific RGB value would make it white
     red: 255
-    green: 255 
+    green: 255
     blue: 255
-  potion: # only works on potion like items
-    type: # https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionType.html
-    extended: true/false # whether it should be for the longer duration or not
-    upgraded: true/false # whether it should be potency I or II
+  potion: # Only works on potion like items
+    type: # Generally, the sensible name for the potion in english, separated by underscores
+    extended: true/false # Whether it should be for the longer duration or not
+    upgraded: true/false # Whether it should be potency I or II
 ```
+
+[List of all enchantment names](https://github.com/Xemorr/superheroes/wiki/List-of-all-the-enchantments)
+
+[List of all trim patterns and materials](https://github.com/Xemorr/superheroes/wiki/List-of-all-the-trim)
+
+[List of all potion names](https://github.com/Xemorr/superheroes/wiki/List-of-all-the-potions)
