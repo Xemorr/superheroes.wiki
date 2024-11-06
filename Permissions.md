@@ -1,19 +1,32 @@
 # Permissions
 
-## /hero command
-superheroes.hero: Allows them to use /hero command
-
-superheroes.hero.others: Allows them to use /hero on other people
-
-superheroes.hero.bypasscooldown: Allows them to use /hero regardless of whether it is on cooldown or not
-
-superheroes.hero.hero_name Allows them to switch to the hero specified in the hero_name
-
-superheroes.notify Get messages about updates to the Superheroes plugin, and get reminded to install SuperheroesPlusUltra if you're a large server without it
-
-superheroes.check The ability to run /hero check and see what hero you're using
-
-superheroes.check.others The ability to run /hero check <name> and see what hero they're using
-
-## /reroll command
-superheroes.reroll: Allows them to use /reroll
+  superheroes.hero:
+    description: Allows them to use /hero
+    default: op
+  superheroes.hero.reroll:
+    description: Allows them to use /reroll
+    default: op
+  superheroes.hero.select.others:
+    description: Allows them to use /hero on other people
+    default: op
+  superheroes.hero.select.bypasscooldown:
+    description: Allows them to use /hero regardless of whether it is on cooldown or not
+    default: op
+  superheroes.notify:
+    description: Get informed about new updates to the Superheroes plugin!
+    default: op
+  superheroes.hero.check:
+    description: Allows the user to check what their own hero is
+    default: true
+  superheroes.hero.check.others:
+    description: Allows the user to check what other people's hero is
+    default: op
+  superheroes.hero.reload:
+    description: Reloads the plugin
+    default: op
+  superheroes.hero.import:
+    description: Imports from the export file into your current database
+    default: op
+  superheroes.hero.export:
+    description: Exports the current database to a YAML file
+    default: op
