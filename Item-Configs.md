@@ -28,6 +28,7 @@ metadata:
       operation: ADD_NUMBER # Supports all operations at https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/AttributeModifier.Operation.html
   enchants:
     protection: 4 # Generally, the sensible name for the enchant in english, separated by underscores
+  trim:
     pattern: EYE
     material: COPPER
   color: # Only works on Leather Armor, this specific RGB value would make it white
